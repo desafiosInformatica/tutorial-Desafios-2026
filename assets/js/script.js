@@ -508,7 +508,7 @@ document.addEventListener('DOMContentLoaded', () => {
             text: `
                 <div class="step-block">
                     <p style="margin-bottom: 1rem;">En caso de no tener pilas se recomienda hacer una conexión directa de los sensores ultrasónicos al puente H, esto se realiza conectado el cable pulpo correspondiente al GND y al VCC en el poder y tierra del puente H.</p>
-                    <p style="margin-bottom: 1rem;">Al realizar esto ahora conectando el robot al PC y además ocupando una pila que no necesita estar completamente cargada o ser la más cara se podrá comprobar la funcionalidad del robot de forma estática.</p>
+                    <p style="margin-bottom: 1rem;">Al realizar esto ahora conectando el robot al PC y además ocupando una pila que no necesita estar completamente cargada o ser la más cara, se podrá comprobar la funcionalidad del robot de forma estática.</p>
                 </div>
             `,
             images: ['assets/img/prueba_sin_pilas_1.jpg', 'assets/img/prueba_sin_pilas_2.jpg']
